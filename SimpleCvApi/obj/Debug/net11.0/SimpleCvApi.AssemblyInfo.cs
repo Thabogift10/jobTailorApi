@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SimpleCvApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fce2ae38298111740b3cc0c4c4fbc0d46c4a6c90")]
 [assembly: System.Reflection.AssemblyProductAttribute("SimpleCvApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SimpleCvApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

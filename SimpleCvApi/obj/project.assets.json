@@ -1769,19 +1769,19 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\USER\\.nuget\\packages\\": {}
+    "/home/thabo-lubhele/.nuget/packages/": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\USER\\Desktop\\ICT Job AI Agent simulation\\SimpleCvApi\\SimpleCvApi\\SimpleCvApi.csproj",
+      "projectUniqueName": "/home/thabo-lubhele/Desktop/JobTailor AI Agent/jobTailorApi/SimpleCvApi/SimpleCvApi.csproj",
       "projectName": "SimpleCvApi",
-      "projectPath": "C:\\Users\\USER\\Desktop\\ICT Job AI Agent simulation\\SimpleCvApi\\SimpleCvApi\\SimpleCvApi.csproj",
-      "packagesPath": "C:\\Users\\USER\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\USER\\Desktop\\ICT Job AI Agent simulation\\SimpleCvApi\\SimpleCvApi\\obj\\",
+      "projectPath": "/home/thabo-lubhele/Desktop/JobTailor AI Agent/jobTailorApi/SimpleCvApi/SimpleCvApi.csproj",
+      "packagesPath": "/home/thabo-lubhele/.nuget/packages/",
+      "outputPath": "/home/thabo-lubhele/Desktop/JobTailor AI Agent/jobTailorApi/SimpleCvApi/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\USER\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "/home/thabo-lubhele/.nuget/NuGet/NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net11.0"
@@ -1843,7 +1843,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.100/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/11.0.100/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.AspNetCore": "(,11.0.32767]",
           "Microsoft.AspNetCore.Antiforgery": "(,11.0.32767]",
